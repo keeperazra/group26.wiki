@@ -69,6 +69,10 @@ When Domain is set up on mgmt:
 Change DNS to = 172.16.1.12  
 Alternate DNS = 172.16.1.13  
 
+In the Inbound Firewall Rules, enable the rule:  
+File and Printer Sharing (Echo Request - ICMPv4-In)  
+This allows ping requests  
+
 ## W2:
 LAN Interface  
 IP = 172.16.1.101  
@@ -76,3 +80,7 @@ Subnet = 255.255.255.0
 Default Gateway = 172.16.1.2  
 DNS = 172.16.1.12  
 Alternate DNS = 172.16.1.13  
+
+In the Inbound Firewall Rules, enable the rule:  
+File and Printer Sharing (Echo Request - ICMPv4-In)  
+This allows ping requests  
