@@ -14,16 +14,21 @@ sudo pip install wheel pywinrm pywinrm[kerberos]
 ```
 
 Added user deployer
-nano /etc/sudoers.d/sys265
+
+Edit /etc/sudoers.d/sys265
+```
+deployer ALL=(ALL) NOPASSWD: ALL
+```
 
 ```bash
 ssh-keygen -t rsa -b 2048 -C "key"
+ssh-copy-id -i id_rsa.pub dhcp1@util-group26
+ssh-copy-id -i id_rsa.pub dhcp2@util-group26
 ssh-copy-id -i id_rsa.pub deployer@util-group26
-dhcp1
-dhcp2
+```
+It is now possible to invoke ssh deployer@server-name
 
-ssh deployer@server-name
-
+```bash
 mkdir -p ansible/roles
 
 cd ansible
