@@ -1,4 +1,4 @@
-UTIL Application Deployment & Installation Through Ansible:
+### UTIL Application Deployment & Installation Through Ansible:
 On MGMT2, in /ansible/inventory.txt, move util-group26 into its own sub-group named [util] above it like so:
 ```
 dhcp1-group26
@@ -99,6 +99,24 @@ Playbook README link:
 https://galaxy.ansible.com/geerlingguy/nginx
 
 ### Adding a Windows domain user using Ansible:
+Update inventory.txt:
+```
+[linux]
+dhcp1-group26
+dhcp2-group26
+fw1-group26
+[util]
+util-group26
+[mgmt]
+mgmt1-group26
+[mgmt:vars]
+ansible_user=group26-adm@group26.local
+ansible_connection=winrm
+ansible_winrm_server_cert_validation=ignore
+ansible_winrm_transport=ntlm
+ansible_winrm_port=5986
+```
+
 On MGMT2, navigate once more to the ~/ansible/roles directory and create a file called windows_user.yml with the following lines:
 ```yml
 ---
