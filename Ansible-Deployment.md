@@ -54,7 +54,7 @@ ansible-playbook -i inventory.txt roles/http.yml
 ```
 
 Now, on either of the workstations, connect to UTIL and verify everything is working:  
-IMAGE MISSING
+![Browser connection from w1 verifying successful nginx deployment](https://github.com/keeperazra/group26/blob/master/images/w1nginx.PNG)
 
 ### Creating a user with password:
 Creating the file user.yml:
@@ -76,7 +76,7 @@ This will give you the hash value of the password
 ```
 
 Run the playbook with the following command:  
-IMAGE MISSING
+![Successful execution of the user.yml playbook](https://github.com/keeperazra/group26/blob/master/images/userplaybook.PNG)
 
 ### Installing tree package with yum:
 Create the file yum.yml:
@@ -93,7 +93,7 @@ Create the file yum.yml:
 ```
 
 Run the playbook with the following command:  
-IMAGE MISSING
+![Successful execution of the yum playbook](https://github.com/keeperazra/group26/blob/master/images/yumplaybook.PNG)
 
 Playbook README link:
 https://galaxy.ansible.com/geerlingguy/nginx
@@ -140,4 +140,4 @@ ansible-playbook -i inventory.txt roles/windows_user.yml --ask-pass
 ```
 
 Check Domain Users on MGMT1 to ensure the user’s creation:  
-IMAGE MISSING
+![JEFF LIVES!](https://github.com/keeperazra/group26/blob/master/images/jefflives.PNG)
