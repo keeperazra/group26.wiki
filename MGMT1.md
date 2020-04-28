@@ -7,19 +7,19 @@ Domain user = group26-adm
 DFS share added as `\\group26.local\dfsshare\Profile` which mirrors onto `\\dfs1-group26\DFS` and `\\dfs2-group26\DFS`  
 Regular share added at `\\mgmt1-group26\Resources`
 
-IMAGE MISSING  
+![Roaming user profiles config](https://github.com/keeperazra/group26/blob/master/images/roaming.PNG)  
 Value is `\\group26.local\dfsshare\Profiles\%USERNAME%`
 
-IMAGE MISSING  
+![Wallpaper config](https://github.com/keeperazra/group26/blob/master/images/wallpaper.PNG)  
 Value is `\\mgmt1-group26\Resources\abstract wallpaper.jpg`
 
-IMAGE MISSING  
+![Firewall rules](https://github.com/keeperazra/group26/blob/master/images/firewall.PNG)  
 Enable firewall rules on to allow for RDP.
 
-IMAGE MISSING  
+![RDP connection enabled](https://github.com/keeperazra/group26/blob/master/images/rdpcon.PNG)  
 Allow RDP connections for users.
 
-IMAGE MISSING  
+![RDP connections secured](https://github.com/keeperazra/group26/blob/master/images/rdpsec.PNG)  
 Require authentication for all RDP sessions.
 
 In order to use Ansible on MGMT1, open Powershell and use the following commands:
